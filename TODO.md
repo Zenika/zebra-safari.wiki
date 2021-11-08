@@ -1,15 +1,14 @@
 # Tasks
 
-## Création des routes pour l'API
+* Création des routes pour l'API
+  - GET /resources - ADMIN
+  - POST /craft
+  - GET /survivors/{survivorId}/inventory
+  - GET /loot
 
-- GET /resources - ADMIN
-- POST /craft
-- GET /survivors/{survivorId}/inventory
-- GET /loot
+* Choix et création de la BDD
 
-## Choix et création de la BDD
-
-## Auth utilisateur google Zenika
+* Auth utilisateur google Zenika
 
 # Comment contribuer
 
