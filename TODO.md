@@ -1,5 +1,3 @@
-# TODO NEXT (c'est des idées)
-
 ## Création des routes pour l'API
 
 - GET /resources - ADMIN
